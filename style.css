@@ -1,0 +1,116 @@
+.top-bar {
+  background-color: #3c6ef2;
+  font-size: 14px;
+  height: 50px;
+  font-weight: bold;
+  font-size: 16px;
+}
+.navbar-nav .nav-link {
+  color: #000;
+  font-weight: 500;
+  margin: 0 8px;
+}
+.navbar-nav .nav-link:hover {
+  color: #3c6ef2;
+}
+.btn-primary {
+  background-color: #3c6ef2;
+  border: none;
+  font-weight: bold;
+  padding: 6px 20px;
+  border-radius: 6px;
+}
+
+.btn-primary:hover {
+  background-color: #274fbd;
+}
+.animate-zoom {
+  animation: slowZoom 10s ease-in-out forwards;
+}
+
+@keyframes slowZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.05);
+  }
+}
+.carousel-item {
+  transition: transform 1s ease, opacity 1s ease;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  opacity: 0.5; 
+  background-color: white; 
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  background-size: 60% 60%; 
+}
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  opacity: 0.9;
+}
+.overlap-cards {
+  margin-top: -70px; 
+  z-index: 10;
+}
+
+.info-card {
+  background-color: #3c6ef2;
+  color: white;
+  border-radius: 10px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-10px);
+}
+.counter-section {
+  position: relative;
+  z-index: 1;
+}
+.counter-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 66, 165, 0.6); 
+  z-index: -1;
+}
+.testimonial-section {
+  width: 100%;
+  background: #2b6cf1;
+  background-size: cover;
+  background-position: center;
+}
+
+.testimonial-section .dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: white;
+  border-radius: 50%;
+  display: inline-block;
+  opacity: 0.5;
+}
+
+.testimonial-section .dot.active {
+  opacity: 1;
+}
+
+.department-hero {
+  background: url('https://www.swasthyahospital.com/img/figure/figure2.jpg') no-repeat right;
+  background-size: cover;
+  min-height: 250px;
+}
+.departments-section a:hover {
+  color: #2b6cf1;
+}
+.table td {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+}
